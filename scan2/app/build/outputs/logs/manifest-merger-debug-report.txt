@@ -1,0 +1,391 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml:2:1-50:12
+INJECTED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml:2:1-50:12
+INJECTED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml:2:1-50:12
+INJECTED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml:2:1-50:12
+MERGED from [androidx.databinding:viewbinding:8.5.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/151c2af9e8fcd7b6cc2e857722b1009c/transformed/viewbinding-8.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.material:material:1.12.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/e117d64d2e0ed2ef00f6ca56945a0733/transformed/material-1.12.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/5ea09f483555fe14f7eaffc6e95ee6c9/transformed/constraintlayout-2.1.4/AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/5dfcbc91f8270bd637d3ed757276ccdc/transformed/appcompat-resources-1.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat:1.7.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/9cec0d818d612b0a343e0918046b8067/transformed/appcompat-1.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/fa300cbb799effa8313e50f3ab3e4f50/transformed/viewpager2-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment:1.5.4] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/43458d44f6720694cb8b2dcbfcd2ae16/transformed/fragment-1.5.4/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity-ktx:1.9.2] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/053537c38e6791ae6eadb65f55b50ae4/transformed/activity-ktx-1.9.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.9.2] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/94f80497e7cab105a07734c8b22c34cb/transformed/activity-1.9.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/636249437b6dd3b61733859741fc3ee1/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.13.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/69d13cc27f0bd5480765ce869b02bc7e/transformed/core-ktx-1.13.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/d15a23e0ef973d37c339f6d22dd75e46/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/2d493c1c8dc340d6f593c458e79d41c1/transformed/emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/4d5ad667de197a70770f06dfc1122390/transformed/drawerlayout-1.1.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/4e8d9b34815ac41bb5c14ffc50311092/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.5.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/2913698e073781fd1a72deef8eea63c4/transformed/transition-1.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/f9f7838c146b6ea73a671d3c9e5f1744/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/fc7edfaebdf6a27dff19dfbff320d116/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/66182db46dc8c8627f84a92bafeece33/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/5b8eabc0832c9ba77a4c4cae80474a39/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/af6fb98082918446c2796bb3998ad89a/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/f4253ede803daaef845cb12aa8ad57c6/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/8a7e08c20267bc8738ef7840ab678a1e/transformed/recyclerview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.1.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/08720baed1132a26bbd606ebf604d61e/transformed/customview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.13.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/98e05234e6f4925d538d7db6e17eba79/transformed/core-1.13.1/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/37c25ec1c5d081fa0c166c56ee9a7081/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/a5441776852db93a065fa08e4cea0cca/transformed/lifecycle-viewmodel-ktx-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/dd5d4d32eaf2be29f3126627d903caff/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.6.2] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/73ea9ca0cf47477358a278844a71a022/transformed/lifecycle-runtime-ktx-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/93091a21ea9881ff58768f1685597c16/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/2286a613098dacc760e39f7bbc134070/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/e38846433c20c1341e9c5f3215f11751/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/144de2c08ce0c49d8388b425e8dfc949/transformed/lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/8dd3305add1ebb68165c8c0b8b4405bf/transformed/savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/1f9152be730b41498b0248d498d1826b/transformed/zxing-android-embedded-4.3.0/AndroidManifest.xml:17:1-56:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/49505a3ac1b3f65fdb6e94ab19805096/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/86366619601af236a8d925f26a0095e1/transformed/profileinstaller-1.3.1/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.cardview:cardview:1.0.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/984e0969b4216317081af7250c60bdbb/transformed/cardview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/adb59893c922f9c11ddbab600878b5a6/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/dc4d73f0fd250d98b2e41d65af1c8ca1/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/bcef64bbbebadac3a3ffea31978e326e/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/41a2cb4548e882a59fca4a3f66f9bcbd/transformed/tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/aead6ed08ed3f0c342e4d1094476803d/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/164221a3954d4b94e1402942ae08deec/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/6a88dd31147bec01601076d3700e12b7/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/281c2febcf2ff33ac64ecf93ba87074b/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/96a917946f4214af433d6f6e7239783a/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:2:1-7:12
+	package
+		ADDED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml:3:5-37
+		INJECTED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml:5:5-67
+	android:name
+		ADDED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml:5:22-64
+application
+ADDED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml:7:5-48:19
+INJECTED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml:7:5-48:19
+MERGED from [com.google.android.material:material:1.12.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/e117d64d2e0ed2ef00f6ca56945a0733/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.12.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/e117d64d2e0ed2ef00f6ca56945a0733/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/5ea09f483555fe14f7eaffc6e95ee6c9/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/5ea09f483555fe14f7eaffc6e95ee6c9/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/2d493c1c8dc340d6f593c458e79d41c1/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/2d493c1c8dc340d6f593c458e79d41c1/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.13.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/98e05234e6f4925d538d7db6e17eba79/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/98e05234e6f4925d538d7db6e17eba79/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/93091a21ea9881ff58768f1685597c16/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/93091a21ea9881ff58768f1685597c16/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:23:5-33:19
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/1f9152be730b41498b0248d498d1826b/transformed/zxing-android-embedded-4.3.0/AndroidManifest.xml:46:5-54:19
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/1f9152be730b41498b0248d498d1826b/transformed/zxing-android-embedded-4.3.0/AndroidManifest.xml:46:5-54:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/86366619601af236a8d925f26a0095e1/transformed/profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/86366619601af236a8d925f26a0095e1/transformed/profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/dc4d73f0fd250d98b2e41d65af1c8ca1/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/dc4d73f0fd250d98b2e41d65af1c8ca1/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/bcef64bbbebadac3a3ffea31978e326e/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/bcef64bbbebadac3a3ffea31978e326e/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/98e05234e6f4925d538d7db6e17eba79/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml:12:9-35
+	android:label
+		ADDED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml:10:9-41
+	android:roundIcon
+		ADDED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml:11:9-54
+	android:icon
+		ADDED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml:9:9-43
+	android:allowBackup
+		ADDED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml:8:9-35
+	android:theme
+		ADDED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml:13:9-48
+	android:usesCleartextTraffic
+		ADDED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml:14:9-44
+activity#com.example.scancartmp.MainActivity
+ADDED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml:18:9-27:20
+	android:exported
+		ADDED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml:20:13-36
+	android:name
+		ADDED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml:19:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml:22:13-25:29
+action#android.intent.action.MAIN
+ADDED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml:23:17-69
+	android:name
+		ADDED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml:23:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml:24:17-77
+	android:name
+		ADDED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml:24:27-74
+activity#com.example.scancartmp.CartActivity
+ADDED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml:30:9-32:40
+	android:exported
+		ADDED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml:32:13-37
+	android:name
+		ADDED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml:31:13-41
+activity#com.example.scancartmp.PaymentActivity
+ADDED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml:35:9-37:40
+	android:exported
+		ADDED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml:37:13-37
+	android:name
+		ADDED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml:36:13-44
+activity#com.example.scancartmp.products.ProductListActivity
+ADDED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml:39:9-41:40
+	android:exported
+		ADDED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml:41:13-37
+	android:name
+		ADDED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml:40:13-57
+activity#com.example.scancartmp.products.ProductFormActivity
+ADDED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml:43:9-45:40
+	android:exported
+		ADDED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml:45:13-37
+	android:name
+		ADDED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml:44:13-57
+uses-sdk
+INJECTED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml
+INJECTED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml
+MERGED from [androidx.databinding:viewbinding:8.5.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/151c2af9e8fcd7b6cc2e857722b1009c/transformed/viewbinding-8.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.5.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/151c2af9e8fcd7b6cc2e857722b1009c/transformed/viewbinding-8.5.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.material:material:1.12.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/e117d64d2e0ed2ef00f6ca56945a0733/transformed/material-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.12.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/e117d64d2e0ed2ef00f6ca56945a0733/transformed/material-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/5ea09f483555fe14f7eaffc6e95ee6c9/transformed/constraintlayout-2.1.4/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/5ea09f483555fe14f7eaffc6e95ee6c9/transformed/constraintlayout-2.1.4/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/5dfcbc91f8270bd637d3ed757276ccdc/transformed/appcompat-resources-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/5dfcbc91f8270bd637d3ed757276ccdc/transformed/appcompat-resources-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/9cec0d818d612b0a343e0918046b8067/transformed/appcompat-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/9cec0d818d612b0a343e0918046b8067/transformed/appcompat-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/fa300cbb799effa8313e50f3ab3e4f50/transformed/viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/fa300cbb799effa8313e50f3ab3e4f50/transformed/viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/43458d44f6720694cb8b2dcbfcd2ae16/transformed/fragment-1.5.4/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/43458d44f6720694cb8b2dcbfcd2ae16/transformed/fragment-1.5.4/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity-ktx:1.9.2] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/053537c38e6791ae6eadb65f55b50ae4/transformed/activity-ktx-1.9.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.2] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/053537c38e6791ae6eadb65f55b50ae4/transformed/activity-ktx-1.9.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.9.2] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/94f80497e7cab105a07734c8b22c34cb/transformed/activity-1.9.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.9.2] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/94f80497e7cab105a07734c8b22c34cb/transformed/activity-1.9.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/636249437b6dd3b61733859741fc3ee1/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/636249437b6dd3b61733859741fc3ee1/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/69d13cc27f0bd5480765ce869b02bc7e/transformed/core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/69d13cc27f0bd5480765ce869b02bc7e/transformed/core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/d15a23e0ef973d37c339f6d22dd75e46/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/d15a23e0ef973d37c339f6d22dd75e46/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/2d493c1c8dc340d6f593c458e79d41c1/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/2d493c1c8dc340d6f593c458e79d41c1/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/4d5ad667de197a70770f06dfc1122390/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/4d5ad667de197a70770f06dfc1122390/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/4e8d9b34815ac41bb5c14ffc50311092/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/4e8d9b34815ac41bb5c14ffc50311092/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.5.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/2913698e073781fd1a72deef8eea63c4/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/2913698e073781fd1a72deef8eea63c4/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/f9f7838c146b6ea73a671d3c9e5f1744/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/f9f7838c146b6ea73a671d3c9e5f1744/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/fc7edfaebdf6a27dff19dfbff320d116/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/fc7edfaebdf6a27dff19dfbff320d116/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/66182db46dc8c8627f84a92bafeece33/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/66182db46dc8c8627f84a92bafeece33/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/5b8eabc0832c9ba77a4c4cae80474a39/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/5b8eabc0832c9ba77a4c4cae80474a39/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/af6fb98082918446c2796bb3998ad89a/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/af6fb98082918446c2796bb3998ad89a/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/f4253ede803daaef845cb12aa8ad57c6/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/f4253ede803daaef845cb12aa8ad57c6/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/8a7e08c20267bc8738ef7840ab678a1e/transformed/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/8a7e08c20267bc8738ef7840ab678a1e/transformed/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/08720baed1132a26bbd606ebf604d61e/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/08720baed1132a26bbd606ebf604d61e/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.13.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/98e05234e6f4925d538d7db6e17eba79/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/98e05234e6f4925d538d7db6e17eba79/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/37c25ec1c5d081fa0c166c56ee9a7081/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/37c25ec1c5d081fa0c166c56ee9a7081/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/a5441776852db93a065fa08e4cea0cca/transformed/lifecycle-viewmodel-ktx-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.6.2] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/a5441776852db93a065fa08e4cea0cca/transformed/lifecycle-viewmodel-ktx-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/dd5d4d32eaf2be29f3126627d903caff/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/dd5d4d32eaf2be29f3126627d903caff/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.6.2] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/73ea9ca0cf47477358a278844a71a022/transformed/lifecycle-runtime-ktx-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.6.2] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/73ea9ca0cf47477358a278844a71a022/transformed/lifecycle-runtime-ktx-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/93091a21ea9881ff58768f1685597c16/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/93091a21ea9881ff58768f1685597c16/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/2286a613098dacc760e39f7bbc134070/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/2286a613098dacc760e39f7bbc134070/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/e38846433c20c1341e9c5f3215f11751/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/e38846433c20c1341e9c5f3215f11751/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/144de2c08ce0c49d8388b425e8dfc949/transformed/lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/144de2c08ce0c49d8388b425e8dfc949/transformed/lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/8dd3305add1ebb68165c8c0b8b4405bf/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/8dd3305add1ebb68165c8c0b8b4405bf/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/1f9152be730b41498b0248d498d1826b/transformed/zxing-android-embedded-4.3.0/AndroidManifest.xml:20:5-44
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/1f9152be730b41498b0248d498d1826b/transformed/zxing-android-embedded-4.3.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/49505a3ac1b3f65fdb6e94ab19805096/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/49505a3ac1b3f65fdb6e94ab19805096/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/86366619601af236a8d925f26a0095e1/transformed/profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/86366619601af236a8d925f26a0095e1/transformed/profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/984e0969b4216317081af7250c60bdbb/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/984e0969b4216317081af7250c60bdbb/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/adb59893c922f9c11ddbab600878b5a6/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/adb59893c922f9c11ddbab600878b5a6/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/dc4d73f0fd250d98b2e41d65af1c8ca1/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/dc4d73f0fd250d98b2e41d65af1c8ca1/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/bcef64bbbebadac3a3ffea31978e326e/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/bcef64bbbebadac3a3ffea31978e326e/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/41a2cb4548e882a59fca4a3f66f9bcbd/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/41a2cb4548e882a59fca4a3f66f9bcbd/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/aead6ed08ed3f0c342e4d1094476803d/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/aead6ed08ed3f0c342e4d1094476803d/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/164221a3954d4b94e1402942ae08deec/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/164221a3954d4b94e1402942ae08deec/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/6a88dd31147bec01601076d3700e12b7/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/6a88dd31147bec01601076d3700e12b7/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/281c2febcf2ff33ac64ecf93ba87074b/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/281c2febcf2ff33ac64ecf93ba87074b/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/96a917946f4214af433d6f6e7239783a/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/96a917946f4214af433d6f6e7239783a/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+	android:targetSdkVersion
+		INJECTED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /home/nitram/Downloads/scanv4/scan2/app/src/main/AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/2d493c1c8dc340d6f593c458e79d41c1/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/93091a21ea9881ff58768f1685597c16/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/93091a21ea9881ff58768f1685597c16/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/86366619601af236a8d925f26a0095e1/transformed/profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/86366619601af236a8d925f26a0095e1/transformed/profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/bcef64bbbebadac3a3ffea31978e326e/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/bcef64bbbebadac3a3ffea31978e326e/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/2d493c1c8dc340d6f593c458e79d41c1/transformed/emoji2-1.3.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/2d493c1c8dc340d6f593c458e79d41c1/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/2d493c1c8dc340d6f593c458e79d41c1/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/2d493c1c8dc340d6f593c458e79d41c1/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/2d493c1c8dc340d6f593c458e79d41c1/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/2d493c1c8dc340d6f593c458e79d41c1/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/2d493c1c8dc340d6f593c458e79d41c1/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/98e05234e6f4925d538d7db6e17eba79/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/98e05234e6f4925d538d7db6e17eba79/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/98e05234e6f4925d538d7db6e17eba79/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+permission#com.example.scancartmp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/98e05234e6f4925d538d7db6e17eba79/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/98e05234e6f4925d538d7db6e17eba79/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/98e05234e6f4925d538d7db6e17eba79/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/98e05234e6f4925d538d7db6e17eba79/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/98e05234e6f4925d538d7db6e17eba79/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+uses-permission#com.example.scancartmp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/98e05234e6f4925d538d7db6e17eba79/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/98e05234e6f4925d538d7db6e17eba79/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/93091a21ea9881ff58768f1685597c16/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/93091a21ea9881ff58768f1685597c16/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/93091a21ea9881ff58768f1685597c16/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:30:17-78
+uses-permission#android.permission.CAMERA
+ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/1f9152be730b41498b0248d498d1826b/transformed/zxing-android-embedded-4.3.0/AndroidManifest.xml:22:5-65
+	android:name
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/1f9152be730b41498b0248d498d1826b/transformed/zxing-android-embedded-4.3.0/AndroidManifest.xml:22:22-62
+uses-feature#android.hardware.camera
+ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/1f9152be730b41498b0248d498d1826b/transformed/zxing-android-embedded-4.3.0/AndroidManifest.xml:25:5-27:36
+	android:required
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/1f9152be730b41498b0248d498d1826b/transformed/zxing-android-embedded-4.3.0/AndroidManifest.xml:27:9-33
+	android:name
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/1f9152be730b41498b0248d498d1826b/transformed/zxing-android-embedded-4.3.0/AndroidManifest.xml:26:9-47
+uses-feature#android.hardware.camera.front
+ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/1f9152be730b41498b0248d498d1826b/transformed/zxing-android-embedded-4.3.0/AndroidManifest.xml:28:5-30:36
+	android:required
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/1f9152be730b41498b0248d498d1826b/transformed/zxing-android-embedded-4.3.0/AndroidManifest.xml:30:9-33
+	android:name
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/1f9152be730b41498b0248d498d1826b/transformed/zxing-android-embedded-4.3.0/AndroidManifest.xml:29:9-53
+uses-feature#android.hardware.camera.autofocus
+ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/1f9152be730b41498b0248d498d1826b/transformed/zxing-android-embedded-4.3.0/AndroidManifest.xml:33:5-35:36
+	android:required
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/1f9152be730b41498b0248d498d1826b/transformed/zxing-android-embedded-4.3.0/AndroidManifest.xml:35:9-33
+	android:name
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/1f9152be730b41498b0248d498d1826b/transformed/zxing-android-embedded-4.3.0/AndroidManifest.xml:34:9-57
+uses-feature#android.hardware.camera.flash
+ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/1f9152be730b41498b0248d498d1826b/transformed/zxing-android-embedded-4.3.0/AndroidManifest.xml:36:5-38:36
+	android:required
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/1f9152be730b41498b0248d498d1826b/transformed/zxing-android-embedded-4.3.0/AndroidManifest.xml:38:9-33
+	android:name
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/1f9152be730b41498b0248d498d1826b/transformed/zxing-android-embedded-4.3.0/AndroidManifest.xml:37:9-53
+uses-feature#android.hardware.screen.landscape
+ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/1f9152be730b41498b0248d498d1826b/transformed/zxing-android-embedded-4.3.0/AndroidManifest.xml:39:5-41:36
+	android:required
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/1f9152be730b41498b0248d498d1826b/transformed/zxing-android-embedded-4.3.0/AndroidManifest.xml:41:9-33
+	android:name
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/1f9152be730b41498b0248d498d1826b/transformed/zxing-android-embedded-4.3.0/AndroidManifest.xml:40:9-57
+uses-feature#android.hardware.wifi
+ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/1f9152be730b41498b0248d498d1826b/transformed/zxing-android-embedded-4.3.0/AndroidManifest.xml:42:5-44:36
+	android:required
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/1f9152be730b41498b0248d498d1826b/transformed/zxing-android-embedded-4.3.0/AndroidManifest.xml:44:9-33
+	android:name
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/1f9152be730b41498b0248d498d1826b/transformed/zxing-android-embedded-4.3.0/AndroidManifest.xml:43:9-45
+activity#com.journeyapps.barcodescanner.CaptureActivity
+ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/1f9152be730b41498b0248d498d1826b/transformed/zxing-android-embedded-4.3.0/AndroidManifest.xml:47:9-53:63
+	android:screenOrientation
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/1f9152be730b41498b0248d498d1826b/transformed/zxing-android-embedded-4.3.0/AndroidManifest.xml:50:13-56
+	android:clearTaskOnLaunch
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/1f9152be730b41498b0248d498d1826b/transformed/zxing-android-embedded-4.3.0/AndroidManifest.xml:49:13-45
+	android:stateNotNeeded
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/1f9152be730b41498b0248d498d1826b/transformed/zxing-android-embedded-4.3.0/AndroidManifest.xml:51:13-42
+	android:windowSoftInputMode
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/1f9152be730b41498b0248d498d1826b/transformed/zxing-android-embedded-4.3.0/AndroidManifest.xml:53:13-60
+	android:theme
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/1f9152be730b41498b0248d498d1826b/transformed/zxing-android-embedded-4.3.0/AndroidManifest.xml:52:13-54
+	android:name
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/1f9152be730b41498b0248d498d1826b/transformed/zxing-android-embedded-4.3.0/AndroidManifest.xml:48:13-74
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/86366619601af236a8d925f26a0095e1/transformed/profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/86366619601af236a8d925f26a0095e1/transformed/profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/86366619601af236a8d925f26a0095e1/transformed/profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/86366619601af236a8d925f26a0095e1/transformed/profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/86366619601af236a8d925f26a0095e1/transformed/profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/86366619601af236a8d925f26a0095e1/transformed/profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/86366619601af236a8d925f26a0095e1/transformed/profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/86366619601af236a8d925f26a0095e1/transformed/profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/86366619601af236a8d925f26a0095e1/transformed/profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/86366619601af236a8d925f26a0095e1/transformed/profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/86366619601af236a8d925f26a0095e1/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/86366619601af236a8d925f26a0095e1/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/86366619601af236a8d925f26a0095e1/transformed/profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/86366619601af236a8d925f26a0095e1/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/86366619601af236a8d925f26a0095e1/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/86366619601af236a8d925f26a0095e1/transformed/profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/86366619601af236a8d925f26a0095e1/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/86366619601af236a8d925f26a0095e1/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/86366619601af236a8d925f26a0095e1/transformed/profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/86366619601af236a8d925f26a0095e1/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/nitram/.gradle/caches/9.0-milestone-1/transforms/86366619601af236a8d925f26a0095e1/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:25-92

@@ -1,0 +1,10 @@
+[
+  {
+    "id": "1",
+    "name": "Galleta Oreo",
+    "price": 1200,
+    "barcode": "7801234567890",
+    "stock": 20,
+    "imageRes": "oreo"
+  }
+]

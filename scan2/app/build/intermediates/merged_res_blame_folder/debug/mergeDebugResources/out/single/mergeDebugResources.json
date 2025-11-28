@@ -1,0 +1,42 @@
+[
+    {
+        "merged": "/home/nitram/.gradle/daemon/9.0-milestone-1/com.example.scancartmp.app-debug-36:/layout_item_product.xml.flat",
+        "source": "/home/nitram/.gradle/daemon/9.0-milestone-1/com.example.scancartmp.app-main-38:/layout/item_product.xml"
+    },
+    {
+        "merged": "/home/nitram/.gradle/daemon/9.0-milestone-1/com.example.scancartmp.app-debug-36:/layout_activity_payment.xml.flat",
+        "source": "/home/nitram/.gradle/daemon/9.0-milestone-1/com.example.scancartmp.app-main-38:/layout/activity_payment.xml"
+    },
+    {
+        "merged": "com.example.scancartmp.app-debug-36:/layout_activity_main.xml.flat",
+        "source": "com.example.scancartmp.app-main-38:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/nitram/.gradle/daemon/9.0-milestone-1/com.example.scancartmp.app-debug-36:/layout_activity_main.xml.flat",
+        "source": "/home/nitram/.gradle/daemon/9.0-milestone-1/com.example.scancartmp.app-main-38:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/nitram/.gradle/daemon/9.0-milestone-1/com.example.scancartmp.app-debug-36:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/home/nitram/.gradle/daemon/9.0-milestone-1/com.example.scancartmp.app-main-38:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/home/nitram/.gradle/daemon/9.0-milestone-1/com.example.scancartmp.app-debug-36:/layout_activity_cart.xml.flat",
+        "source": "/home/nitram/.gradle/daemon/9.0-milestone-1/com.example.scancartmp.app-main-38:/layout/activity_cart.xml"
+    },
+    {
+        "merged": "/home/nitram/.gradle/daemon/9.0-milestone-1/com.example.scancartmp.app-debug-36:/layout_activity_product_list.xml.flat",
+        "source": "/home/nitram/.gradle/daemon/9.0-milestone-1/com.example.scancartmp.app-main-38:/layout/activity_product_list.xml"
+    },
+    {
+        "merged": "/home/nitram/.gradle/daemon/9.0-milestone-1/com.example.scancartmp.app-debug-36:/raw_products.json.flat",
+        "source": "/home/nitram/.gradle/daemon/9.0-milestone-1/com.example.scancartmp.app-main-38:/raw/products.json"
+    },
+    {
+        "merged": "/home/nitram/.gradle/daemon/9.0-milestone-1/com.example.scancartmp.app-debug-36:/layout_activity_product_form.xml.flat",
+        "source": "/home/nitram/.gradle/daemon/9.0-milestone-1/com.example.scancartmp.app-main-38:/layout/activity_product_form.xml"
+    },
+    {
+        "merged": "/home/nitram/.gradle/daemon/9.0-milestone-1/com.example.scancartmp.app-debug-36:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "/home/nitram/.gradle/daemon/9.0-milestone-1/com.example.scancartmp.app-main-38:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    }
+]
